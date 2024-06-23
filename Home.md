@@ -1,0 +1,2 @@
+Welcome to the mine-issues wiki!
+like the mine-issues repos itself, it is intended to be a sort of mono-wiki for all repos mine-related, so we don't have to think too hard about where to look for relevant info 
