@@ -1,6 +1,7 @@
 adding `-Dorg.gradle.debug=true` to JAVA_OPTS will make gradle do the equivalent of 
 > adding -agentlib:jdwp=transport=dt_socket,server=y,suspend=y,address=5005 to the JVM command line
 > and will suspend the virtual machine until a debugger is attached
+
 e.g. the extremely primitive jdb -attach 5005
 
 one issue with doing the above is that it seems to countermand the `org.gradle.daemon=false` directive, noting that:
